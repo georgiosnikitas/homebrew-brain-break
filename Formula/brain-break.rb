@@ -2,8 +2,8 @@
 class BrainBreak < Formula
   desc "An AI-powered terminal quiz app"
   homepage "https://www.npmjs.com/package/brain-break"
-  url "https://registry.npmjs.org/brain-break/-/brain-break-1.18.2.tgz"
-  sha256 "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f"
+  url "https://registry.npmjs.org/brain-break/-/brain-break-1.18.4.tgz"
+  sha256 "a6a536ac3a9ad488a91f52591a718685be16f648644e9ecb0b56487ee9413985"
   license "MIT"
 
   depends_on "node"
